@@ -11,7 +11,6 @@ import java.util.regex.Pattern;
 
 public class MacroProcessorImpl implements MacroProcessor {
 
-    // Regex компілюється один раз (static final constant) для продуктивності
     private static final Pattern MACRO_PATTERN = Pattern.compile("([a-zA-Z_][a-zA-Z0-9_]*)\\s*\\(([^)]*)\\)");
 
     private final Map<String, Macro> macros = new HashMap<>();
